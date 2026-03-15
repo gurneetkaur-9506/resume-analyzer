@@ -1,0 +1,29 @@
+
+    John Doe
+    Software Developer
+
+    Professional Summary:
+    Experienced software developer with 5+ years in full-stack development.
+    Proficient in Python, JavaScript, React, Node.js, and SQL databases.
+    Strong background in agile development and team collaboration.
+
+    Skills:
+    - Python, Django, Flask
+    - JavaScript, React, Node.js
+    - SQL, PostgreSQL, MySQL
+    - Git, Docker, AWS
+    - Agile, Scrum, REST APIs
+    - HTML, CSS, TypeScript
+
+    Experience:
+    Senior Developer at Tech Corp (2020-Present)
+    - Developed web applications using React and Node.js
+    - Built REST APIs with Python and Django
+    - Managed databases with PostgreSQL and MySQL
+    - Deployed applications on AWS using Docker
+
+    Junior Developer at Startup Inc (2018-2020)
+    - Worked with JavaScript and React for frontend development
+    - Implemented backend services with Node.js
+    - Used Git for version control and collaboration
+    

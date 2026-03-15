@@ -1,0 +1,15 @@
+John Doe
+Software Engineer
+
+Professional Summary
+Experienced software engineer with 5 years in web development.
+Skilled in Python, JavaScript, React, and Node.js.
+
+Work Experience:
+Senior Developer at Tech Corp (2020-Present)
+- Developed web applications using React and Python
+- Led a team of 3 developers
+- Implemented CI/CD pipelines
+
+Education:
+BS Computer Science, University of Tech (2019)
